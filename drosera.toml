@@ -1,0 +1,17 @@
+ethereum_rpc = "https://ethereum-hoodi-rpc.publicnode.com/"
+drosera_rpc = "https://relay.hoodi.drosera.io/"
+eth_chain_id = 560048
+drosera_address = "0x91cB447BaFc6e0EA0F4Fe056F5a9b1F14bb06e5D"
+
+[traps]
+
+[traps.network_congestion_watcher]
+path = "out/NetworkCongestionWatcher.sol/NetworkCongestionWatcher.json"
+response_contract = "0x45D72546b23548CC9D127fd0d5A0BB36F1264bbe"
+response_function = "respondToCongestion(uint256,uint256,uint256)"
+cooldown_period_blocks = 33
+min_number_of_operators = 1
+max_number_of_operators = 2
+block_sample_size = 10
+private_trap = true
+whitelist = ["0xF4E951088584779704d0B60dC1A0e85f06b4bD34"]
